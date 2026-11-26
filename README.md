@@ -42,11 +42,15 @@ Voraussetzung: Docker (Docker Desktop) läuft lokal.
 1. Zugang einrichten — `.env.local.example` kopieren, die Kopie `.env.local` nennen und darin
    eine der beiden Variablen setzen:
    - `CLAUDE_CODE_OAUTH_TOKEN` — für ein eigenes Claude.ai-Abo (Pro/Max/Team/
-     Enterprise). Einmalig erzeugen:
+     Enterprise). Empfohlen, wenn du bereits mit "claude" auf deinem Rechner eingeloggt bist.
+     Einmalig erzeugen mit:
      ```
-     docker run -it --rm ghcr.io/<owner>/bewerbungs-pipeline:latest claude setup-token
+     docker run -it --rm ghcr.io/CAS-AG/bewerbungs-pipeline:latest claude setup-token
      ```
-     Link im Browser öffnen/bestätigen, ausgegebenes Token in `.env.local`
+     ```
+     (docker run -it --rm ghcr.io/<owner>/bewerbungs-pipeline:latest claude setup-token)
+     ```
+     Der Befehl gibt einen Link aus. Diesen Link im Browser öffnen & bestätigen, ausgegebenes Token in `.env.local`
      eintragen (gültig ca. 1 Jahr).
    - `ANTHROPIC_API_KEY` — falls stattdessen ein Anthropic-Console-/API-Zugang
      verwendet wird.
