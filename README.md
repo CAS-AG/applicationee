@@ -39,7 +39,7 @@ Master-Profil.md              Das eigene Profil. Es kann selbst geschrieben werd
 
 Voraussetzung: Docker (Docker Desktop) läuft lokal.
 
-1. Zugang einrichten — `.env.local.example` nach `.env.local` kopieren und
+1. Zugang einrichten — `.env.local.example` kopieren, die Kopie `.env.local` nennen und darin
    eine der beiden Variablen setzen:
    - `CLAUDE_CODE_OAUTH_TOKEN` — für ein eigenes Claude.ai-Abo (Pro/Max/Team/
      Enterprise). Einmalig erzeugen:
